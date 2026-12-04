@@ -77,3 +77,13 @@ input, select, textarea { padding: .65rem .8rem; border: 1px solid var(--line); 
 @media (prefers-reduced-motion: reduce) {
     * { transition: none !important; }
 }
+
+.table-wrap { overflow-x: auto; border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); }
+table { width: 100%; border-collapse: collapse; }
+th, td { padding: .7rem 1rem; text-align: left; border-bottom: 1px solid var(--line); }
+tbody tr:last-child td { border-bottom: 0; }
+tbody tr:hover { background: var(--bg); }
+.num { text-align: right; white-space: nowrap; }
+.actions { display: flex; gap: .75rem; align-items: center; }
+.actions form { margin: 0; }
+.btn-danger, .btn-danger:hover { background: var(--err); }

@@ -204,3 +204,26 @@ Tabel SQLite
 ![alt text](image-7.png)
 
 Alur registrasi sudah dijelaskan pada [poin 6](## 6. Alur form: registrasi), password tidak disimpan menjadi plain text. Data at rest diamankan menggunakan enkripsi.
+
+## 11. CRUD Admin (Latihan Pertemuan 12)
+
+### Fitur Kelola Produk
+
+![alt text](image-8.png)
+
+### Operasi Create Product
+![alt text](image-9.png)
+
+### Operasi Update Product
+
+ubah harga cappuccino dari 25.000 menjadi 20.000
+
+![alt text](image-10.png)
+
+### Operasi Delete Product
+
+![alt text](image-11.png)
+
+Hapus Cappuccino
+
+![alt text](image-12.png)
