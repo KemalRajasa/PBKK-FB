@@ -192,3 +192,15 @@ php spark migrate
 php spark db:seed ProductSeeder
 php spark serve
 ```
+
+## 10. Dokumentasi Auth (Latihan Pertemuan 11)
+
+Percobaan Register
+
+![alt text](image-6.png)
+
+Tabel SQLite
+
+![alt text](image-7.png)
+
+Alur registrasi sudah dijelaskan pada [poin 6](## 6. Alur form: registrasi), password tidak disimpan menjadi plain text. Data at rest diamankan menggunakan enkripsi.
