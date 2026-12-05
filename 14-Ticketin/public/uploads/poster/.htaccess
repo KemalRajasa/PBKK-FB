@@ -1,0 +1,4 @@
+# berkas unggahan tidak boleh dijalankan sebagai skrip
+<FilesMatch "\.(?i:php\d?|phtml|phar)$">
+    Require all denied
+</FilesMatch>

@@ -1,0 +1,31 @@
+:root {
+    --tinta: #1b1f3b;
+    --aksen: #ffb100;
+    --kertas: #f6f2ea;
+    --garis: #d9d1c1;
+}
+body { background: var(--kertas); color: var(--tinta); font-family: 'Source Sans 3', system-ui, sans-serif; }
+h1, h2, h3, .merek, .angka { font-family: 'Bricolage Grotesque', 'Source Sans 3', sans-serif; letter-spacing: -.02em; }
+h1 { font-weight: 800; }
+.bar { background: var(--tinta); border-bottom: 4px solid var(--aksen); }
+.merek { font-size: 1.5rem; font-weight: 800; }
+.merek span { color: var(--aksen); }
+.btn-aksen { background: var(--aksen); border-color: var(--aksen); color: var(--tinta); font-weight: 600; }
+.btn-aksen:hover, .btn-aksen:focus-visible { background: var(--tinta); border-color: var(--tinta); color: #fff; }
+.panel { background: #fff; border: 1px solid var(--garis); border-radius: 6px; padding: 1.25rem; }
+.angka { font-size: 1.8rem; font-weight: 800; }
+
+/* kartu berbentuk sobekan tiket */
+.tiket { background: #fff; border: 1px solid var(--garis); border-radius: 10px; overflow: hidden; height: 100%; display: flex; flex-direction: column; color: inherit; text-decoration: none; transition: transform .15s; }
+a.tiket:hover, a.tiket:focus-visible { transform: translateY(-4px); border-color: var(--tinta); }
+.tiket .gambar { aspect-ratio: 16 / 9; width: 100%; object-fit: cover; background: linear-gradient(135deg, var(--tinta) 60%, var(--aksen) 60%); }
+.tiket .badan { padding: 1rem; flex: 1; }
+.tiket .sobek { border-top: 2px dashed var(--garis); padding: .75rem 1rem; display: flex; justify-content: space-between; font-weight: 600; }
+.qr { width: min(260px, 100%); }
+
+.pagination { gap: .25rem; margin-top: 1rem; }
+.pagination li a { display: block; padding: .35rem .7rem; border: 1px solid var(--garis); background: #fff; color: var(--tinta); text-decoration: none; border-radius: 4px; }
+.pagination li.active a { background: var(--tinta); color: #fff; }
+
+@media (prefers-reduced-motion: reduce) { .tiket { transition: none; } }
+.pagination li.active:only-child { display: none; }
